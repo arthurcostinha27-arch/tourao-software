@@ -1,2 +1,5 @@
-# tourao-software
-Site institucional da Tourão Software
+# Tourão Software
+
+Site institucional da Tourão Software.
+
+Desenvolvido por **Arthur da Costa Tourão**.

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Tourão Software — sistemas, aplicativos e soluções digitais sob medida.">
+  <title>Tourão Software</title>
+  <style>
+    :root{--blue:#1463ff;--navy:#07162f;--cyan:#35d8ff;--light:#f4f7fb;--text:#5d6678}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--navy);background:#fff}
+    header{height:78px;display:flex;align-items:center;position:absolute;z-index:10;width:100%;color:#fff}
+    nav{width:min(1120px,calc(100% - 40px));margin:auto;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-size:22px;font-weight:800}.brand span{color:var(--cyan)}
+    nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0} nav a{color:inherit;text-decoration:none;font-size:15px;font-weight:600}
+    .btn{display:inline-block;border-radius:8px;padding:13px 20px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700}
+    .hero{min-height:690px;background:linear-gradient(115deg,#07162f 0%,#0a2d67 65%,#0b69c5 100%);color:#fff;display:flex;align-items:center;overflow:hidden}
+    .hero-inner{width:min(1120px,calc(100% - 40px));margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+    .hero h1{font-size:58px;line-height:1.05;margin:0 0 24px}.hero h1 span{color:var(--cyan)}
+    .hero p{max-width:560px;font-size:19px;line-height:1.7;color:#d5e1f3;margin:0 0 32px}.hero-actions{display:flex;gap:14px}
+    .btn-outline{background:transparent;border:1px solid #91a9c9}.visual{position:relative;height:430px}.orb{position:absolute;border-radius:50%;background:linear-gradient(135deg,#35d8ff,#1463ff);right:30px;top:30px;width:330px;height:330px;box-shadow:0 30px 100px #268cff55}
+    .screen{position:absolute;width:410px;height:260px;right:-10px;top:95px;border:10px solid #eaf3ff;border-radius:16px;background:#eff5ff;box-shadow:0 30px 70px #03112880;transform:rotate(-3deg);padding:24px}
+    .screen-head{height:12px;width:150px;border-radius:8px;background:#1b73f4}.screen-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.screen-card{height:82px;border-radius:8px;background:#fff}.screen-card:first-child{background:#cbeaff}
+    section{padding:90px 20px}.container{max-width:1120px;margin:auto}.section-label{color:var(--blue);font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:2px}.section-title{font-size:42px;margin:12px 0 16px}.section-text{color:var(--text);line-height:1.7}
+    .services{background:var(--light)}.section-head{text-align:center;max-width:650px;margin:0 auto 46px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{background:#fff;border-radius:14px;padding:32px;box-shadow:0 12px 35px #07162f0a}.icon{width:54px;height:54px;border-radius:12px;background:#eaf1ff;color:var(--blue);display:grid;place-items:center;font-size:24px}.card h3{font-size:20px;margin:22px 0 12px}.card p{color:var(--text);line-height:1.65}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.code-box{border-radius:16px;background:var(--navy);padding:36px;color:#87b7ff;font-family:monospace;line-height:2;box-shadow:0 20px 50px #07162f25}.code-box b{color:#35d8ff}.stats{display:flex;gap:40px;margin-top:30px}.stat strong{display:block;font-size:34px;color:var(--blue)}.stat span{color:var(--text)}
+    .cta{background:linear-gradient(100deg,#1463ff,#0a3da1);color:#fff;text-align:center}.cta .section-text{color:#dbe7ff}.cta .btn{background:#fff;color:var(--blue);margin-top:18px}
+    footer{background:#051229;color:#b7c3d6;padding:28px 20px}.footer-inner{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center}.footer-inner strong{color:#fff}
+    @media(max-width:800px){nav ul{display:none}.hero-inner,.about-grid{grid-template-columns:1fr}.hero{padding:120px 0 60px}.hero h1{font-size:42px}.visual{display:none}.cards{grid-template-columns:1fr}.stats{flex-wrap:wrap}.footer-inner{gap:20px;flex-direction:column;text-align:center}}
+  </style>
+</head>
+<body>
+  <header><nav><div class="brand">Tourão <span>Software</span></div><ul><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#sobre">Sobre nós</a></li><li><a href="#contato">Contato</a></li></ul></nav></header>
+  <main>
+    <section class="hero" id="inicio"><div class="hero-inner"><div><h1>Tecnologia que impulsiona o seu <span>negócio.</span></h1><p>Desenvolvemos software sob medida, aplicativos e plataformas digitais com foco em performance, segurança e resultados reais.</p><div class="hero-actions"><a class="btn" href="#contato">Fale conosco</a><a class="btn btn-outline" href="#servicos">Conheça nossos serviços</a></div></div><div class="visual"><div class="orb"></div><div class="screen"><div class="screen-head"></div><div class="screen-grid"><div class="screen-card"></div><div class="screen-card"></div><div class="screen-card"></div></div></div></div></div></section>
+    <section class="services" id="servicos"><div class="container"><div class="section-head"><div class="section-label">O que fazemos</div><h2 class="section-title">Soluções digitais completas</h2><p class="section-text">Da estratégia ao lançamento, transformamos desafios em produtos confiáveis e fáceis de usar.</p></div><div class="cards"><article class="card"><div class="icon">&lt;/&gt;</div><h3>Desenvolvimento de Software</h3><p>Sistemas personalizados para automatizar processos, integrar equipes e acelerar o crescimento da sua empresa.</p></article><article class="card"><div class="icon">▣</div><h3>Aplicativos Mobile</h3><p>Experiências nativas e multiplataforma para Android e iOS, pensadas para engajar usuários e gerar valor.</p></article><article class="card"><div class="icon">◎</div><h3>Sites e Plataformas Web</h3><p>Sites rápidos, seguros e responsivos, com interfaces modernas que convertem visitantes em clientes.</p></article></div></div></section>
+    <section id="sobre"><div class="container about-grid"><div><div class="section-label">Sobre a Tourão</div><h2 class="section-title">Código limpo. Resultados claros.</h2><p class="section-text">Somos uma empresa de tecnologia dedicada a criar soluções inteligentes. Trabalhamos lado a lado com nossos clientes, do planejamento à manutenção, garantindo qualidade em cada detalhe.</p><div class="stats"><div class="stat"><strong>100%</strong><span>sob medida</span></div><div class="stat"><strong>Ágil</strong><span>entrega contínua</span></div><div class="stat"><strong>Segura</strong><span>arquitetura sólida</span></div></div></div><div class="code-box"><b>const</b> solução = {<br>&nbsp;&nbsp; estratégia: <b>"eficiente"</b>,<br>&nbsp;&nbsp; tecnologia: <b>"moderna"</b>,<br>&nbsp;&nbsp; resultado: <b>"excelente"</b><br>};</div></div></section>
+    <section class="cta" id="contato"><div class="container"><div class="section-label" style="color:#80dbff">Vamos conversar</div><h2 class="section-title">Pronto para transformar sua ideia em realidade?</h2><p class="section-text">Conte-nos sobre seu projeto e descubra como podemos ajudar.</p><a class="btn" href="mailto:contato@touraosoftware.com">Solicitar orçamento</a></div></section>
+  </main>
+  <footer><div class="footer-inner"><strong>Tourão Software</strong><span>© 2026 Tourão Software. Todos os direitos reservados.</span><span>Feito por Arthur da Costa Tourão</span></div></footer>
+</body>
+</html>
